@@ -211,9 +211,10 @@
                                 <el-button onclick="yingx()">英心</el-button>
                                 <el-button onclick="xnmlong()">邪能</el-button>
                                 <el-button onclick="baixiang()">白祥</el-button>
-                                 <el-button onclick="djzj()">電競戰戟</el-button>
+                                <el-button onclick="djzj()">電競戰戟</el-button>
                                 <el-button onclick="bjak()">白金AK</el-button>
-                                <el-button onclick="gou()">(白金)🐶9星up</el-button>
+                                <el-button onclick="gou()">🐶9星up</el-button>
+                                <el-button onclick="lkge()">林肯感恩</el-button>
                             </div>
                         </div>
                     </el-collapse-transition>
@@ -711,6 +712,31 @@ h5gg.searchNearby('0.43', 'F32','0x100');
 h5gg.searchNumber('0.43', 'F32', '0x00000000', '0x200000000');
 h5gg.editAll('0.16', 'F32');
 alert("電競戰戟微無後")
+}
+}
+function lkge(){//林肯感恩無後射速
+let name = prompt('無後1,微無後2');
+if (name === '1') {
+h5gg.clearResults();
+h5gg.searchNumber('405161~405166', 'I32', '0x00000000', '0x200000000');
+h5gg.searchNearby('0.415~0.450', 'F32','0x100');
+h5gg.searchNumber('0.415~0.450', 'F32', '0x00000000', '0x200000000');
+//h5gg.editAll('0.075', 'F32');
+h5gg.searchNearby('0.44~0.49', 'F32','0x100');
+h5gg.searchNumber('0.44~0.49', 'F32', '0x00000000', '0x200000000');
+h5gg.editAll('0', 'F32');
+alert("林肯感恩節無後")
+}
+else if (name === '2') {
+h5gg.clearResults();
+h5gg.searchNumber('405161~405166', 'I32', '0x00000000', '0x200000000');
+h5gg.searchNearby('0.415~0.450', 'F32','0x100');
+h5gg.searchNumber('0.415~0.450', 'F32', '0x00000000', '0x200000000');
+//h5gg.editAll('0.08', 'F32');
+h5gg.searchNearby('0.44~0.49', 'F32','0x100');
+h5gg.searchNumber('0.44~0.49', 'F32', '0x00000000', '0x200000000');
+h5gg.editAll('0.16', 'F32');
+alert("林肯感恩節微無後")
 }
 }
 // ==================== 7. [ESP 透視與瞬移] 全域變數與偏移量 ====================
@@ -1298,7 +1324,7 @@ var app = new Vue({
                     // 卡密已驗證，直接啟動 (因為我們已將 renderESP 設為永久執行，因此不需再次 requestAnimationFrame)
                 } 
                 else {
-                    let pwd = prompt("請輸入繪製卡密：", ""); const validPasswords = ["iovecxin", "iovecxin1", "8150401C", "8120201E", "8130001C", "8112401E"];
+                    let pwd = prompt("請輸入繪製卡密：", ""); const validPasswords = ["iovecxin", "iovecxin1", "8150401C", "8120201E", "8112401E"];
                     if (validPasswords.includes(pwd)) {
                         if (confirm("卡密正確！是否記憶卡密？")) localStorage.setItem('draw_auth_passed', 'true'); else localStorage.removeItem('draw_auth_passed');
                     } else {
